@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "stackcostindex",
+  "version": "0.1.0",
+  "description": "Compare published list pricing for Make, Zapier, n8n, ElevenLabs, LLM APIs (OpenAI, Anthropic, xAI), and managed WordPress hosting (Kinsta, Cloudways, WP Engine) from StackCostIndex.",
+  "author": {
+    "name": "Cane Capital LLC",
+    "url": "https://stackcostindex.com/"
+  },
+  "homepage": "https://stackcostindex.com/",
+  "license": "Dataset: free to cite with attribution to StackCostIndex and a link to https://stackcostindex.com/data/",
+  "keywords": [
+    "make vs zapier",
+    "n8n pricing",
+    "llm api cost",
+    "elevenlabs pricing",
+    "kinsta vs cloudways",
+    "ai stack tco"
+  ],
+  "extensions": {
+    "com.openai": {
+      "displayName": "StackCostIndex",
+      "shortDescription": "AI, workflow automation (Make/Zapier/n8n), voice & managed hosting TCO calculators.",
+      "category": "Developer Tools",
+      "privacyPolicyUrl": "https://stackcostindex.com/privacy/",
+      "termsOfServiceUrl": "https://stackcostindex.com/terms/",
+      "logoPath": "assets/logo.png"
+    }
+  }
+}

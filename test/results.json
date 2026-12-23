@@ -1,0 +1,979 @@
+{
+  "plugin": "stackcostindex",
+  "timestamp": "2026-12-23T02:10:48.765Z",
+  "passed": 194,
+  "failed": 0,
+  "total": 194,
+  "checks": [
+    {
+      "name": "health status 200",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "health auth none",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "health dataset sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "6 tools registered",
+      "pass": true,
+      "detail": "got 6"
+    },
+    {
+      "name": "tool readOnlyHint: list_coverage",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "tool readOnlyHint: compare_automation_cost",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "tool readOnlyHint: estimate_llm_api_cost",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "tool readOnlyHint: estimate_voice_ai_cost",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "tool readOnlyHint: compare_wordpress_hosting",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "tool readOnlyHint: get_calculator_url",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "list_coverage: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "list_coverage: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "list_coverage: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "list_coverage: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "list_coverage: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "list_coverage: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "list_coverage: 10 LLM models",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "automation 10000x5 annual: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "automation 10000x5 annual: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "automation 10000x5 annual: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "automation 10000x5 annual: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "automation 10000x5 annual: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "automation 10000x5 annual: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "automation Make matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "automation Zapier matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "automation n8n Cloud matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "automation n8n Self matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "automation 50000x4 monthly: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "automation 50000x4 monthly: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "automation 50000x4 monthly: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "automation 50000x4 monthly: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "automation 50000x4 monthly: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "automation 50000x4 monthly: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "automation Make matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "automation Zapier matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "automation n8n Cloud matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "automation n8n Self matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "automation 100x1 annual: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "automation 100x1 annual: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "automation 100x1 annual: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "automation 100x1 annual: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "automation 100x1 annual: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "automation 100x1 annual: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "automation Make matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "automation Zapier matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "automation n8n Cloud matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "automation n8n Self matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm all 10: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm all 10: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm all 10: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm all 10: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm all 10: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm all 10: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm all 10 returned",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm gpt-6-luna: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm gpt-6-luna: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm gpt-6-luna: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm gpt-6-luna: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm gpt-6-luna: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm gpt-6-luna: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm gpt-6-luna monthly matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm claude-haiku-5.5: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm claude-haiku-5.5: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm claude-haiku-5.5: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm claude-haiku-5.5: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm claude-haiku-5.5: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm claude-haiku-5.5: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm claude-haiku-5.5 monthly matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm gpt-6.1-terra: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm gpt-6.1-terra: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm gpt-6.1-terra: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm gpt-6.1-terra: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm gpt-6.1-terra: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm gpt-6.1-terra: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm gpt-6.1-terra monthly matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm grok-4.5: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm grok-4.5: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm grok-4.5: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm grok-4.5: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm grok-4.5: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm grok-4.5: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm grok-4.5 monthly matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm grok-4.7: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm grok-4.7: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm grok-4.7: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm grok-4.7: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm grok-4.7: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm grok-4.7: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm grok-4.7 monthly matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm gpt-6.2-sol: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm gpt-6.2-sol: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm gpt-6.2-sol: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm gpt-6.2-sol: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm gpt-6.2-sol: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm gpt-6.2-sol: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm gpt-6.2-sol monthly matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm claude-sonnet-5.5: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm claude-sonnet-5.5: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm claude-sonnet-5.5: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm claude-sonnet-5.5: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm claude-sonnet-5.5: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm claude-sonnet-5.5: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm claude-sonnet-5.5 monthly matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm claude-opus-5.5: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm claude-opus-5.5: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm claude-opus-5.5: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm claude-opus-5.5: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm claude-opus-5.5: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm claude-opus-5.5: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm claude-opus-5.5 monthly matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm gpt-6.3-astra: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm gpt-6.3-astra: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm gpt-6.3-astra: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm gpt-6.3-astra: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm gpt-6.3-astra: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm gpt-6.3-astra: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm gpt-6.3-astra monthly matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm claude-fable-5.2: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm claude-fable-5.2: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm claude-fable-5.2: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm claude-fable-5.2: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm claude-fable-5.2: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm claude-fable-5.2: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "llm claude-fable-5.2 monthly matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown LLM returns isError",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "voice 50: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "voice 50: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "voice 50: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "voice 50: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "voice 50: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "voice 50: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "voice 50 matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "voice 500: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "voice 500: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "voice 500: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "voice 500: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "voice 500: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "voice 500: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "voice 500 matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "voice 2000: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "voice 2000: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "voice 2000: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "voice 2000: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "voice 2000: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "voice 2000: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "voice 2000 matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "voice 20000: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "voice 20000: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "voice 20000: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "voice 20000: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "voice 20000: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "voice 20000: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "voice 20000 matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "hosting 1x25000: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "hosting 1x25000: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "hosting 1x25000: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "hosting 1x25000: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "hosting 1x25000: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "hosting 1x25000: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "hosting Kinsta matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "hosting Cloudways matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "hosting WP Engine matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "hosting 5x100000: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "hosting 5x100000: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "hosting 5x100000: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "hosting 5x100000: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "hosting 5x100000: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "hosting 5x100000: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "hosting Kinsta matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "hosting Cloudways matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "hosting WP Engine matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "hosting 20x500000: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "hosting 20x500000: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "hosting 20x500000: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "hosting 20x500000: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "hosting 20x500000: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "hosting 20x500000: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "hosting Kinsta matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "hosting Cloudways matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "hosting WP Engine matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "get_calculator_url: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "get_calculator_url: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "get_calculator_url: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "get_calculator_url: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "get_calculator_url: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "get_calculator_url: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "get_calculator_url path",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "live URL 200: https://stackcostindex.com/data/stack-cost-dataset.json",
+      "pass": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "live URL 200: https://stackcostindex.com/workflow-automation-tco-calculator/",
+      "pass": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "live URL 200: https://stackcostindex.com/make-vs-zapier-cost-calculator/",
+      "pass": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "live URL 200: https://stackcostindex.com/llm-workflow-token-cost-calculator/",
+      "pass": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "live URL 200: https://stackcostindex.com/elevenlabs-cost-calculator/",
+      "pass": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "live URL 200: https://stackcostindex.com/managed-wordpress-tco-calculator/",
+      "pass": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "live URL 200: https://stackcostindex.com/icons/icon-512.png",
+      "pass": true,
+      "detail": "status 200"
+    }
+  ]
+}
